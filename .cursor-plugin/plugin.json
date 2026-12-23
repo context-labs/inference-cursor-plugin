@@ -1,0 +1,35 @@
+{
+  "name": "inference",
+  "displayName": "Inference.net",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Connect to Inference.net to compare open-weight models and token prices, plan and manage dedicated GPU deployments, review team credit balance and billing history, and inspect inference requests. Authenticates over OAuth 2.1 with project-scoped read-only or read+write access.",
+  "author": {
+    "name": "Inference.net"
+  },
+  "publisher": "Inference.net",
+  "homepage": "https://inference.net",
+  "repository": "https://github.com/context-labs/inference-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "inference",
+    "inference-net",
+    "llm",
+    "gpu",
+    "deployments",
+    "models",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "inference",
+    "ai",
+    "llm",
+    "gpu",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
